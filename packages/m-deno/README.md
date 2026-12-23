@@ -86,7 +86,6 @@ deno add npm:@elcoosp-templates/m-deno
 
 See the [open issues](https://github.com/elcoosp/templates/issues) for a full list of proposed features (and known issues).
 
-
 ## 💻 Contributing
 
 Any contributions you make are **greatly appreciated**.

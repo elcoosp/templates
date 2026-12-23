@@ -77,7 +77,6 @@ kickstart https://github.com/elcoosp/templates -d packages/mm-native-lynx-app -o
 
 See the [open issues](https://github.com/elcoosp/templates/issues) for a full list of proposed features (and known issues).
 
-
 ## 💻 Contributing
 
 Any contributions you make are **greatly appreciated**.
