@@ -12,25 +12,25 @@
     "preview": "rspeedy preview"
   },
   "dependencies": {
-    "@lynx-js/react": "^0.129.1",
-    "i18next": "26.7.1"
+    "@lynx-js/react": "^0.130.2",
+    "i18next": "27.2.17"
   },
   "devDependencies": {
     "unplugin-auto-import": "21.1.0",
-    "@biomejs/biome": "^2.6.4",
-    "@lynx-js/qrcode-rsbuild-plugin": "^0.7.3",
-    "@lynx-js/react-rsbuild-plugin": "^0.22.1",
-    "@lynx-js/rspeedy": "^0.18.4",
+    "@biomejs/biome": "^2.6.12",
+    "@lynx-js/qrcode-rsbuild-plugin": "^0.7.6",
+    "@lynx-js/react-rsbuild-plugin": "^0.22.10",
+    "@lynx-js/rspeedy": "^0.19.6",
     "@lynx-contrib/tailwind-preset": "0.0.2",
-    "@lynx-js/types": "4.4.2",
-    "@tsconfig/node24": "^24.0.5",
-    "@tsconfig/strictest": "^2.0.8",
-    "autoprefixer": "10.6.2",
+    "@lynx-js/types": "4.5.0",
+    "@tsconfig/node24": "^24.0.6",
+    "@tsconfig/strictest": "^2.0.9",
+    "autoprefixer": "10.7.1",
     "rsbuild-plugin-tailwindcss": "^0.2.4",
-    "tailwindcss": "^3.4.17",
+    "tailwindcss": "^3.4.19",
     "typescript": "~6.0.3"
   },
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": ">=18"
   },

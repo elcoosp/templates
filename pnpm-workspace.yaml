@@ -10,3 +10,13 @@ allowBuilds:
   core-js: true
   esbuild: true
   lefthook: true
+minimumReleaseAgeExclude:
+  - "@rslib/core@1.1.5"
+  - rsbuild-plugin-dts@1.1.5
+  - "@turbo/darwin-64@2.11.19"
+  - "@turbo/darwin-arm64@2.11.19"
+  - "@turbo/linux-64@2.11.19"
+  - "@turbo/linux-arm64@2.11.19"
+  - "@turbo/windows-64@2.11.19"
+  - "@turbo/windows-arm64@2.11.19"
+  - turbo@2.11.19
